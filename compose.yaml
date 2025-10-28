@@ -1,0 +1,10 @@
+services:
+  anycubic:
+    build: .
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - /run/user/107275/at-spi/bus:/run/user/107275/at-spi/bus
+    environment:
+      - DISPLAY=unix:0
+    security_opt:
+      - "label=disable"
